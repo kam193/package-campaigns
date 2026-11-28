@@ -1,0 +1,10 @@
+{
+    "name": "otrch",
+    "ecosystem": "pypi",
+    "campaign": "GENERIC-local-poc",
+    "affected_versions": [
+        "0.0.1"
+    ],
+    "campaign_assigned_at": "2026-11-28T21:16:06.538042+00:00",
+    "campaign_data_modified_at": "2026-11-28T21:16:06.557797+00:00"
+}
