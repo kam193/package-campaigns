@@ -21,5 +21,17 @@
     "created_at": "2026-10-02",
     "ioc": [],
     "references": [],
-    "description": "The package imitates real activity and instead deploys a coin miner."
+    "description": "The package imitates real activity and instead deploys a coin miner.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-10-emberlytts",
+            "confidence": "medium"
+        },
+        {
+            "type": "cluster",
+            "name": "Synthesis Profiles",
+            "confidence": "high"
+        }
+    ]
 }

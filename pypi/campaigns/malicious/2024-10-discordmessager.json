@@ -15,5 +15,12 @@
         "https://www.dropbox.com/scl/fi/vckgtlr6pq92uspoj3bku/634364.pyw?rlkey=w2st1zif9lbd4oxz44utimsuv&st=ptdwmi5d&dl=1"
     ],
     "references": [],
-    "description": "During installation, a remote, highly obfuscated script is downloaded and executed. "
+    "description": "During installation, a remote, highly obfuscated script is downloaded and executed. ",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2024-08-embeds-RealtekHDAudioManager",
+            "confidence": "medium"
+        }
+    ]
 }

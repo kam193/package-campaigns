@@ -15,5 +15,12 @@
         "https://t.me/+nnBhXKORtb8xYzNi"
     ],
     "references": [],
-    "description": "During import, package exfiltrates specific global variables to a remote target in a way typical for infostealers"
+    "description": "During import, package exfiltrates specific global variables to a remote target in a way typical for infostealers",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2025-12-runtimeutils",
+            "confidence": "high"
+        }
+    ]
 }

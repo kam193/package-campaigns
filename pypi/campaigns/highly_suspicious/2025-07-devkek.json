@@ -11,5 +11,12 @@
     "created_at": "2025-07-08",
     "ioc": [],
     "references": [],
-    "description": "During import, the package overwrites some built-in methods and replaces Telegram URLs and mentions with hardcoded values. No known usage. \n\nShows some similarities to 2025-04-kql"
+    "description": "During import, the package overwrites some built-in methods and replaces Telegram URLs and mentions with hardcoded values. No known usage. \n\nShows some similarities to 2025-04-kql",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2025-04-kql",
+            "confidence": "low"
+        }
+    ]
 }

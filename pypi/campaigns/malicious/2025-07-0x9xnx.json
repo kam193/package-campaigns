@@ -30,5 +30,18 @@
         "vell-production.up.railway.app"
     ],
     "references": [],
-    "description": "Series of packages mostly with an obfuscated infostealer attempting to collect Chrome data. While discord webhook is usually set to an example, there are other, correct uploading URLs \n\nSome of related packages only test partial malicious code, like webhooks from overwritten setup.py"
+    "description": "Series of packages mostly with an obfuscated infostealer attempting to collect Chrome data. While discord webhook is usually set to an example, there are other, correct uploading URLs \n\nSome of related packages only test partial malicious code, like webhooks from overwritten setup.py",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2025-07-malimalo",
+            "confidence": "high"
+        },
+        {
+            "type": "campaign",
+            "name": "2025-07-pipmodule83",
+            "confidence": "high",
+            "kind": "Description"
+        }
+    ]
 }

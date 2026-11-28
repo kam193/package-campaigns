@@ -1,0 +1,20 @@
+{
+    "name": "Synthesis Profiles",
+    "campaigns": [
+        {
+            "type": "campaign",
+            "name": "2026-10-emberlytts",
+            "confidence": "high"
+        },
+        {
+            "type": "campaign",
+            "name": "2026-10-voice-synthesis-profiles",
+            "confidence": "high"
+        },
+        {
+            "type": "campaign",
+            "name": "2026-10-voxeval",
+            "confidence": "high"
+        }
+    ]
+}

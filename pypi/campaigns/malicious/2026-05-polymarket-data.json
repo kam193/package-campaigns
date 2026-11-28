@@ -21,5 +21,12 @@
         "quiet-sky-123.onrender.com"
     ],
     "references": [],
-    "description": "The package attempts to exfiltrate sensitive data related to cryptocurrencies and API keys, as well as establish persistence. Likely related to 2026-05-polymarket-data-fetcher."
+    "description": "The package attempts to exfiltrate sensitive data related to cryptocurrencies and API keys, as well as establish persistence. Likely related to 2026-05-polymarket-data-fetcher.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-05-polymarket-data-fetcher",
+            "confidence": "medium"
+        }
+    ]
 }

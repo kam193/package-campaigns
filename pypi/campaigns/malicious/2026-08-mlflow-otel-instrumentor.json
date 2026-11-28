@@ -21,5 +21,12 @@
     "references": [
         "https://www.virustotal.com/gui/file/051f87046f4904a6b9a479153e14b1e3c3eb7d9aed7ef2b9360c6bbc081112e9/detection"
     ],
-    "description": "During installation package downloads and executes an executable. The remote executable appears to be broken but suggests intentions for persistence via systemd services, cryptocurrency mining and propagating over the network.  Campaign shows some similarities with 2026-08-boto4"
+    "description": "During installation package downloads and executes an executable. The remote executable appears to be broken but suggests intentions for persistence via systemd services, cryptocurrency mining and propagating over the network.  Campaign shows some similarities with 2026-08-boto4",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-08-boto4",
+            "confidence": "medium"
+        }
+    ]
 }

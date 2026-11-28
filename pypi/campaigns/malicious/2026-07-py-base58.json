@@ -18,5 +18,12 @@
     "references": [
         "https://www.virustotal.com/gui/file/4dd018d84f2f9c35caed7a2c684cff2c1ea3af3a113cceb078a0788eefb93f66/detection"
     ],
-    "description": "The package embeds an executable stealing cryptocurrency wallets data. During import, code saves the executable under a name suggesting system utility and configures cron to run it periodically. The exfiltrated data is encrypted using embedded RSA code before uploading to file-sharing services or IPFS."
+    "description": "The package embeds an executable stealing cryptocurrency wallets data. During import, code saves the executable under a name suggesting system utility and configures cron to run it periodically. The exfiltrated data is encrypted using embedded RSA code before uploading to file-sharing services or IPFS.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-07-metemask-sdk",
+            "confidence": "medium"
+        }
+    ]
 }

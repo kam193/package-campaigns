@@ -41,6 +41,11 @@
             "name": "2026-07-andreiiiiiii_i",
             "confidence": "high",
             "kind": "IoC"
+        },
+        {
+            "type": "campaign",
+            "name": "2026-07-procwire",
+            "confidence": "low"
         }
     ]
 }

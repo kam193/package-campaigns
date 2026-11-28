@@ -20,5 +20,12 @@
         "https://raw.githubusercontent.com/MoneroOcean/xmrig_setup/master/setup_moneroocean_miner.sh"
     ],
     "references": [],
-    "description": "During installation, a cryptominer is secretly installed and started. "
+    "description": "During installation, a cryptominer is secretly installed and started. ",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2024-09-sampleuser123-asciidrawing",
+            "confidence": "medium"
+        }
+    ]
 }

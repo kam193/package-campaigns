@@ -22,5 +22,12 @@
         "https://www.virustotal.com/gui/file/1d26323ed3271a04242cb9054eb2ea2c52fb64a971cff9affa38d55e02cd50d2/detection",
         "https://tria.ge/260217-2y4mksat6h/behavioral1"
     ],
-    "description": "The package pretends to be a development helper but, in fact, downloads a remote executable. Dynamic analysis reveals actions like disabling Windows Defender and interest in cryptocurrencies as well as using Telegram as C2."
+    "description": "The package pretends to be a development helper but, in fact, downloads a remote executable. Dynamic analysis reveals actions like disabling Windows Defender and interest in cryptocurrencies as well as using Telegram as C2.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-02-magichat",
+            "confidence": "medium"
+        }
+    ]
 }

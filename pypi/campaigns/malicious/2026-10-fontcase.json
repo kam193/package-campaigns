@@ -22,5 +22,12 @@
         "https://www.virustotal.com/gui/file/08c3367965ba26fd0c2ed4ecac2fe831cf8fe517af59ce6947ae18b4fa30e20f/detection",
         "https://tria.ge/261013-x3rflayz4j"
     ],
-    "description": "During import, the package downloads and executes an infostealer."
+    "description": "During import, the package downloads and executes an infostealer.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-10-getpubip",
+            "confidence": "medium"
+        }
+    ]
 }

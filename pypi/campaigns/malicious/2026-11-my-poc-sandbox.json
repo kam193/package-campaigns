@@ -16,5 +16,12 @@
         "ahqbb-13-205-45-209.run.pinggy-free.link"
     ],
     "references": [],
-    "description": "During import, the package attempts to start a reverse shell."
+    "description": "During import, the package attempts to start a reverse shell.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-11-mrcl2suhail",
+            "confidence": "high"
+        }
+    ]
 }

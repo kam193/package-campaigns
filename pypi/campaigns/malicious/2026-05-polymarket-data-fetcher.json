@@ -17,5 +17,12 @@
     "created_at": "2026-05-24",
     "ioc": [],
     "references": [],
-    "description": "The code attempts to monitor the clipboard and replace copied cryptocurrency addresses, as well as establish persistence. "
+    "description": "The code attempts to monitor the clipboard and replace copied cryptocurrency addresses, as well as establish persistence. ",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-05-polymarket-data",
+            "confidence": "medium"
+        }
+    ]
 }

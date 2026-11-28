@@ -19,5 +19,12 @@
     "references": [
         "https://tria.ge/261015-hppmhsgx51"
     ],
-    "description": "During import, obfuscated code downloads and executes an infostealer. Campaign shares some similarities with the campaign 2026-10-fontcase."
+    "description": "During import, obfuscated code downloads and executes an infostealer. Campaign shares some similarities with the campaign 2026-10-fontcase.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-10-fontcase",
+            "confidence": "medium"
+        }
+    ]
 }

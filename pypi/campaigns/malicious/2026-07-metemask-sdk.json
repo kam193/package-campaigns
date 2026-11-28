@@ -24,5 +24,12 @@
         "https://gateway.pinata.cloud/ipfs/QmP2RrfNCNabLzPYncMGgFwAmttDafczpJLS8oxvQRBVqg"
     ],
     "references": [],
-    "description": "During import, the code downloads and executes a remote script. The script collects sensitive files, including cryptocurrency wallet private keys and seeds, SSH keys, dotenv files and uploads them to IPFS. After that, it communicates with C2 and awaits further commands to execute. "
+    "description": "During import, the code downloads and executes a remote script. The script collects sensitive files, including cryptocurrency wallet private keys and seeds, SSH keys, dotenv files and uploads them to IPFS. After that, it communicates with C2 and awaits further commands to execute. ",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-07-py-base58",
+            "confidence": "medium"
+        }
+    ]
 }
