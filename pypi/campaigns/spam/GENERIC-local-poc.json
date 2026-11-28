@@ -7,6 +7,7 @@
         "typosquatting"
     ],
     "packages": [
+        "acceelrate",
         "alexsecdemo",
         "anduril-lattice-sdk-bufbuild-py",
         "anduril-lattice-sdk-connectrpc-py",
@@ -32,6 +33,7 @@
         "epft",
         "f34f34wef4ew3r",
         "firecrawl-mcp-server",
+        "gardio",
         "hachoir3",
         "hx-depconf-canary-7f3a",
         "il-supply-chain-security",
