@@ -1,0 +1,11 @@
+{
+    "name": "alogrithms",
+    "ecosystem": "pypi",
+    "campaign": "2026-11-alogithms",
+    "description": "Description: Disguised as a math library, the package provides obfuscated functionality to execute commands and encrypted communication. Previous incarnations also included malicious PTH.",
+    "affected_versions": [
+        "1.0.0"
+    ],
+    "campaign_assigned_at": "2026-11-29T16:53:45.755381+00:00",
+    "campaign_data_modified_at": "2026-11-29T16:53:45.780603+00:00"
+}
