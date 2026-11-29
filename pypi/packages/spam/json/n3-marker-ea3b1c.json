@@ -1,10 +1,10 @@
 {
     "name": "n3-marker-ea3b1c",
     "ecosystem": "pypi",
-    "campaign": "GENERIC-local-poc",
+    "campaign": "2026-11-n3-research",
     "affected_versions": [
         "0.0.1"
     ],
-    "campaign_assigned_at": "2026-11-29T00:12:33.235679+00:00",
-    "campaign_data_modified_at": "2026-11-29T00:12:33.259255+00:00"
+    "campaign_assigned_at": "2026-11-29T20:56:44.212275+00:00",
+    "campaign_data_modified_at": "2026-11-29T20:56:44.228828+00:00"
 }

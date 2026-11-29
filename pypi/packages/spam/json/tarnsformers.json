@@ -1,11 +1,11 @@
 {
     "name": "tarnsformers",
     "ecosystem": "pypi",
-    "campaign": "GENERIC-local-poc",
+    "campaign": "2026-11-n3-research",
     "affected_versions": [
         "0.0.1",
         "0.0.2"
     ],
-    "campaign_assigned_at": "2026-11-28T21:15:02.445030+00:00",
-    "campaign_data_modified_at": "2026-11-28T21:15:02.463174+00:00"
+    "campaign_assigned_at": "2026-11-29T20:56:25.132702+00:00",
+    "campaign_data_modified_at": "2026-11-29T20:56:25.150599+00:00"
 }

@@ -1,10 +1,10 @@
 {
     "schema_version": "1.7.4",
-    "id": "pypi/GENERIC-local-poc/cugraph-equivariant",
-    "published": "2026-11-28T11:40:43.363459+00:00",
-    "modified": "2026-11-28T11:40:43.378761+00:00",
+    "id": "pypi/2026-11-n3-research/cugraph-equivariant",
+    "published": "2026-11-29T20:55:57.801947+00:00",
+    "modified": "2026-11-29T20:55:57.819841+00:00",
     "summary": "Spam code in cugraph-equivariant (PyPI)",
-    "details": "Package is used only to demonstrate dependency confusion without any exfiltration attempts, and there is no other usage\n\n\n---\n\nCategory: SPAM - advertisements, spam packages etc.\n\n\nCampaign: GENERIC-local-poc\n\n\nReasons (based on the campaign):\n\n\n - typosquatting\n\n\n - dependency-confusion\n\n",
+    "details": "Dependency confusion PoC with local-only marker, identified as part of \"N3/N11 research\".\n\n\n---\n\nCategory: SPAM - advertisements, spam packages etc.\n\n\nCampaign: 2026-11-n3-research\n\n\nReasons (based on the campaign):\n\n\n - dependency-confusion\n\n",
     "affected": [
         {
             "package": {

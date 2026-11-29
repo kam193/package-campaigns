@@ -6,7 +6,10 @@
         "dependency-confusion"
     ],
     "packages": [
-        "pytorch3d-cpu"
+        "cugraph-equivariant",
+        "n3-marker-ea3b1c",
+        "pytorch3d-cpu",
+        "tarnsformers"
     ],
     "created_at": "2026-11-29",
     "ioc": [],
