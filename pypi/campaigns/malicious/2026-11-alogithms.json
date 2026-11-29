@@ -8,7 +8,8 @@
     ],
     "packages": [
         "alogithms",
-        "alogrithms"
+        "alogrithms",
+        "autoreply"
     ],
     "created_at": "2026-11-25",
     "ioc": [],
