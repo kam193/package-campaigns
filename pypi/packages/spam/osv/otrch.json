@@ -1,10 +1,10 @@
 {
     "schema_version": "1.7.4",
-    "id": "pypi/GENERIC-local-poc/otrch",
-    "published": "2026-11-28T21:16:06.538042+00:00",
-    "modified": "2026-11-28T21:16:06.557797+00:00",
+    "id": "pypi/2026-11-n3-research/otrch",
+    "published": "2026-11-29T21:06:46.467190+00:00",
+    "modified": "2026-11-29T21:06:46.469203+00:00",
     "summary": "Spam code in otrch (PyPI)",
-    "details": "Package is used only to demonstrate dependency confusion without any exfiltration attempts, and there is no other usage\n\n\n---\n\nCategory: SPAM - advertisements, spam packages etc.\n\n\nCampaign: GENERIC-local-poc\n\n\nReasons (based on the campaign):\n\n\n - typosquatting\n\n\n - dependency-confusion\n\n",
+    "details": "Dependency confusion PoC with local-only marker, identified as part of \"N3/N11 research\".\n\n\n---\n\nCategory: SPAM - advertisements, spam packages etc.\n\n\nCampaign: 2026-11-n3-research\n\n\nReasons (based on the campaign):\n\n\n - dependency-confusion\n\n\n - typosquatting\n\n",
     "affected": [
         {
             "package": {
