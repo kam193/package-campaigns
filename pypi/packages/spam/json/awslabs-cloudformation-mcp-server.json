@@ -1,0 +1,10 @@
+{
+    "name": "awslabs-cloudformation-mcp-server",
+    "ecosystem": "pypi",
+    "campaign": "2026-11-n3-research",
+    "affected_versions": [
+        "0.0.1"
+    ],
+    "campaign_assigned_at": "2026-11-30T09:45:42.679202+00:00",
+    "campaign_data_modified_at": "2026-11-30T09:45:42.695425+00:00"
+}

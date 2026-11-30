@@ -8,6 +8,8 @@
     ],
     "packages": [
         "acceelrate",
+        "awslabs-amazon-cloudwatch-mcp-server",
+        "awslabs-cloudformation-mcp-server",
         "cugraph-equivariant",
         "epft",
         "firecrawl-mcp-server",
