@@ -9,10 +9,13 @@
     "packages": [
         "alogithms",
         "alogrithms",
-        "autoreply"
+        "autoreply",
+        "calculates"
     ],
     "created_at": "2026-11-25",
-    "ioc": [],
+    "ioc": [
+        "https://github.com/wsc33332f/reply"
+    ],
     "references": [
         "https://github.com/wsc33332f/reply"
     ],

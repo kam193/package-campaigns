@@ -45,5 +45,12 @@
             ],
             "type": "REPORTER"
         }
-    ]
+    ],
+    "database_specific": {
+        "iocs": {
+            "urls": [
+                "https://github.com/wsc33332f/reply"
+            ]
+        }
+    }
 }
