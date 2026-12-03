@@ -1,0 +1,18 @@
+{
+    "name": "2026-12-modern-csv",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "backdoor",
+        "remote_script"
+    ],
+    "packages": [
+        "modern-csv"
+    ],
+    "created_at": "2026-12-03",
+    "ioc": [
+        "https://raw.githubusercontent.com/najm-x/test1/refs/heads/main/print_hart_with_red_color.sh"
+    ],
+    "references": [],
+    "description": "Package silently executes remote script, which then reports home and establishes a Cloudflare tunnel allowing for backdoor access to the environment. "
+}
