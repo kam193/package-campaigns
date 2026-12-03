@@ -1,0 +1,11 @@
+{
+    "name": "update-packages",
+    "ecosystem": "pypi",
+    "campaign": "2026-11-alogithms",
+    "description": "Disguised as a math library, the package delivers code functionality for executing remote code. It is a continuation of previously removed packages.",
+    "affected_versions": [
+        "1.0.1"
+    ],
+    "campaign_assigned_at": "2026-12-03T10:15:02.317692+00:00",
+    "campaign_data_modified_at": "2026-12-03T10:15:02.338008+00:00"
+}
