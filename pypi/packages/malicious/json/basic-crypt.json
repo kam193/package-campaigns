@@ -1,0 +1,13 @@
+{
+    "name": "basic-crypt",
+    "ecosystem": "pypi",
+    "campaign": "2026-11-tesec",
+    "description": "This campaign consists of package pairs. One of them carries a malicious payload in the native module, which the other one loads. Malcious packages drop PTH files to ensure persistence.\n\nPackage first discovered by Island.io",
+    "affected_versions": [
+        "1.5.2",
+        "1.5.3",
+        "1.5.4"
+    ],
+    "campaign_assigned_at": "2026-12-04T21:13:14.799058+00:00",
+    "campaign_data_modified_at": "2026-12-04T21:13:14.824658+00:00"
+}

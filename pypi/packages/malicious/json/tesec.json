@@ -1,0 +1,10 @@
+{
+    "name": "tesec",
+    "ecosystem": "pypi",
+    "campaign": "2026-11-tesec",
+    "affected_versions": [
+        "2.7.0"
+    ],
+    "campaign_assigned_at": "2026-11-24T23:01:34.175860+00:00",
+    "campaign_data_modified_at": "2026-11-24T23:01:34.203865+00:00"
+}

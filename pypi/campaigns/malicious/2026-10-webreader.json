@@ -30,5 +30,14 @@
     "references": [
         "https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer"
     ],
-    "description": "In this campaign, malicious packages are published in pairs. One package (\"frontend\" one) carries malicious code hidden in a pickle disguised as a config. A related dependency (a loader package) contains code to load the pickle. During unpickling, malicious code embeded in the pickle file is automatically executed. It then establishes persistence via a PTH file and downloads the next stage payload. It finally acts like a RAT, allowing remote exfiltration and code execution. "
+    "description": "In this campaign, malicious packages are published in pairs. One package (\"frontend\" one) carries malicious code hidden in a pickle disguised as a config. A related dependency (a loader package) contains code to load the pickle. During unpickling, malicious code embeded in the pickle file is automatically executed. It then establishes persistence via a PTH file and downloads the next stage payload. It finally acts like a RAT, allowing remote exfiltration and code execution. ",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-11-tesec",
+            "confidence": "low",
+            "kind": "Wave",
+            "comment": "Island.io connects basic-crypt/colook with a campaign also using the dependency pattern but with different infrastructure. "
+        }
+    ]
 }

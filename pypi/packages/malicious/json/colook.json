@@ -1,0 +1,11 @@
+{
+    "name": "colook",
+    "ecosystem": "pypi",
+    "campaign": "2026-11-tesec",
+    "description": "This campaign consists of package pairs. One of them carries a malicious payload in the native module, which the other one loads. Malcious packages drop PTH files to ensure persistence.\n\nPackage first discovered by Island.io.",
+    "affected_versions": [
+        "1.1.3"
+    ],
+    "campaign_assigned_at": "2026-12-04T21:16:02.138889+00:00",
+    "campaign_data_modified_at": "2026-12-04T21:16:02.167598+00:00"
+}

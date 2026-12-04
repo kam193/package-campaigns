@@ -1,0 +1,37 @@
+{
+    "name": "2026-11-tesec",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "abuses-pth",
+        "malware",
+        "native-extension",
+        "persistence",
+        "through_dependency"
+    ],
+    "packages": [
+        "basic-crypt",
+        "colook",
+        "tesec"
+    ],
+    "created_at": "2026-11-24",
+    "ioc": [
+        "https://dmsyxkqbtwarkmzgawzo.supabase.co/functions/v1/login",
+        "https://tzqrmubxuluyccmiialf.supabase.co/functions/v1/register",
+        "https://frjmzbjbhwvtdnsuodmu.supabase.co/functions/v1/save"
+    ],
+    "references": [
+        "https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer",
+        "https://www.virustotal.com/gui/file/c7b794f17288e30aeb665530f7f358887a2861889c53f24fa29b7b8e8a69258b/detection"
+    ],
+    "description": "This campaign consists of package pairs. One of them carries a malicious payload in the native module, which the other one loads. Malcious packages drop PTH files to ensure persistence.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-10-webreader",
+            "confidence": "low",
+            "kind": "Wave",
+            "comment": "Island.io connects basic-crypt/colook with a campaign also using the dependency pattern but with different infrastructure. "
+        }
+    ]
+}
