@@ -1,0 +1,11 @@
+{
+    "name": "confext",
+    "ecosystem": "pypi",
+    "campaign": "2026-10-webreader",
+    "description": "In this campaign, malicious packages are published in pairs. One package (\"frontend\" one) carries malicious code hidden in a pickle disguised as a config. A related dependency (a loader package) contains code to load the pickle. During unpickling, malicious code embeded in the pickle file is automatically executed. It then establishes persistence via a PTH file and downloads the next stage payload. It finally acts like a RAT, allowing remote exfiltration and code execution.\n\nPackage first discovered by Island.io",
+    "affected_versions": [
+        "0.7.2"
+    ],
+    "campaign_assigned_at": "2026-12-04T20:36:06.142857+00:00",
+    "campaign_data_modified_at": "2026-12-04T20:36:06.198262+00:00"
+}

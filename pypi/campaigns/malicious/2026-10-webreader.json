@@ -13,6 +13,8 @@
         "through_dependency"
     ],
     "packages": [
+        "confext",
+        "mailreader",
         "pafer",
         "pafex",
         "resion",
@@ -24,6 +26,8 @@
         "frjmzbjbhwvtdnsuodmu.supabase.co",
         "https://api.npoint.io/69f11497b6c48bb2b2c5/p"
     ],
-    "references": [],
-    "description": "In this campaign, the main package (webreader) has an embeded pickle disguised as a config. A related dependency (pafer) contains code to load the pickle. During unpickling, malicious code embeded in the pickle file is automatically executed. It then establishes persistence via a PTH file and downloads the next stage payload. It finally acts like a RAT, allowing remote exfiltration and code execution. "
+    "references": [
+        "https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer"
+    ],
+    "description": "In this campaign, malicious packages are published in pairs. One package (\"frontend\" one) carries malicious code hidden in a pickle disguised as a config. A related dependency (a loader package) contains code to load the pickle. During unpickling, malicious code embeded in the pickle file is automatically executed. It then establishes persistence via a PTH file and downloads the next stage payload. It finally acts like a RAT, allowing remote exfiltration and code execution. "
 }

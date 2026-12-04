@@ -20,6 +20,10 @@
     "references": [
         {
             "type": "WEB",
+            "url": "https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer"
+        },
+        {
+            "type": "WEB",
             "url": "https://bad-packages.kam193.eu/pypi/package/pafer"
         }
     ],
