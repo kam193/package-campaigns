@@ -44,7 +44,8 @@
             ],
             "urls": [
                 "https://api.npoint.io/40e32d283a9d97e59252/a",
-                "https://api.npoint.io/69f11497b6c48bb2b2c5/p"
+                "https://api.npoint.io/69f11497b6c48bb2b2c5/p",
+                "https://api.npoint.io/df37d3253fff53e2034f/login"
             ]
         }
     }

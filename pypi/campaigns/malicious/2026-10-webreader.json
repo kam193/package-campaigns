@@ -24,7 +24,8 @@
     "ioc": [
         "https://api.npoint.io/40e32d283a9d97e59252/a",
         "frjmzbjbhwvtdnsuodmu.supabase.co",
-        "https://api.npoint.io/69f11497b6c48bb2b2c5/p"
+        "https://api.npoint.io/69f11497b6c48bb2b2c5/p",
+        "https://api.npoint.io/df37d3253fff53e2034f/login"
     ],
     "references": [
         "https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer"
