@@ -1,0 +1,28 @@
+{
+    "name": "2026-12-ramap",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "RAT",
+        "exfiltration_browser_data",
+        "infostealer",
+        "override_install",
+        "persistence",
+        "remote_executable",
+        "sandbox-detection"
+    ],
+    "packages": [
+        "ramap"
+    ],
+    "created_at": "2026-12-04",
+    "ioc": [
+        "https://discordapp.com/api/webhooks/1542626110825824398/TIFN3YK8GjOKZJCcxjI3k85uhujfBN2GW_O9baMbDSKWGPHbVoBpZaQAdKqgpuNcgxD6",
+        "https://ptb.discord.com/api/webhooks/1558485108426674287/li1SqrJMGwNHJAVpFCegQfJuY-EfaQ0vZe8gLmsQjdvPcUhdi2ijT2L-ot8Y38_rfP7G",
+        "https://www.dropbox.com/scl/fi/f82ncqntaieo6eu8b1o5c/payloads.exe?rlkey=u4ig0py2gqyvo5ep3punwet34&st=0vvttzbi&dl=1"
+    ],
+    "references": [
+        "https://www.virustotal.com/gui/file/c8d1d47ee05ff5765f46f9d7d51ca5575012fed8418e430c54156ebe2cc40db6/detection",
+        "https://tria.ge/261204-14gjkasz4k"
+    ],
+    "description": "During installation, the package downloads and executes an executable being an infostealer."
+}
