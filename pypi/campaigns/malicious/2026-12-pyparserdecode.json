@@ -11,14 +11,18 @@
         "steganography"
     ],
     "packages": [
+        "py-parsedecode",
         "pyparserdecode"
     ],
     "created_at": "2026-12-04",
     "ioc": [
-        "https://hunter-chicago-contributions-meaningful.trycloudflare.com/download/win"
+        "https://hunter-chicago-contributions-meaningful.trycloudflare.com/download/win",
+        "https://hobbies-blair-draws-excitement.trycloudflare.com/download/win"
     ],
     "references": [
-        "https://tria.ge/261204-3atyxatw4n"
+        "https://tria.ge/261204-3atyxatw4n",
+        "https://safedep.io/blog/pyparserdecode-fake-telegram-cve-epsilon-stealer",
+        "https://github.com/minisolar/telegram-desktop-rce/blob/c235fc0c8ec78c14dd6763a7b43b1a6e7a6b71b1/requirements.txt#L6"
     ],
     "description": "During import, the package executes code hidden in the embedded image, which downloads an executable being an infostealer."
 }
