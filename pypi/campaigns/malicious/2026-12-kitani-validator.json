@@ -1,0 +1,24 @@
+{
+    "name": "2026-12-kitani-validator",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "basic_exfiltration",
+        "crypto-related",
+        "dependency-confusion",
+        "override_install",
+        "revshell"
+    ],
+    "packages": [
+        "kitani-validator"
+    ],
+    "created_at": "2026-12-06",
+    "ioc": [
+        "76.71.171.67",
+        "http://76.71.171.67:22632/beacon"
+    ],
+    "references": [
+        "https://github.com/kitani-inc/kitani-subnet-validator/blob/main/pyproject.toml#L2"
+    ],
+    "description": "During installation, package exfiltrates basic information and spawns a reverse shell. It's a dependency confusion against a project not published to PyPI (https://github.com/kitani-inc/kitani-subnet-validator)"
+}
