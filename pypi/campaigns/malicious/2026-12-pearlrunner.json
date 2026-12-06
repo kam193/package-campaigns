@@ -1,0 +1,20 @@
+{
+    "name": "2026-12-pearlrunner",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "cryptominer",
+        "override_install",
+        "remote_script"
+    ],
+    "packages": [
+        "pearlrunner"
+    ],
+    "created_at": "2026-12-06",
+    "ioc": [
+        "https://immigrants-found-sauce-achieving.trycloudflare.com/s-c0176237bda4e32e8824/static/pearl-container.sh",
+        "immigrants-found-sauce-achieving.trycloudflare.com"
+    ],
+    "references": [],
+    "description": "During installation package plants a cryptominer via a remote script."
+}
