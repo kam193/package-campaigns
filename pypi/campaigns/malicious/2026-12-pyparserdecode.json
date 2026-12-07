@@ -11,6 +11,7 @@
         "steganography"
     ],
     "packages": [
+        "py-dparsing",
         "py-parsedecode",
         "pyparserdecode"
     ],
