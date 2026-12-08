@@ -1,0 +1,15 @@
+{
+    "name": "Alogithms",
+    "campaigns": [
+        {
+            "type": "campaign",
+            "name": "2026-11-alogithms",
+            "confidence": "high"
+        },
+        {
+            "type": "campaign",
+            "name": "2026-12-personals",
+            "confidence": "high"
+        }
+    ]
+}

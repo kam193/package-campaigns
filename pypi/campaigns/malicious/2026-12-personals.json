@@ -1,0 +1,40 @@
+{
+    "name": "2026-12-personals",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "obfuscation",
+        "remote_executable",
+        "remote_script"
+    ],
+    "packages": [
+        "personals"
+    ],
+    "created_at": "2026-12-08",
+    "ioc": [
+        "http://newstodaynow.dpdns.org:8080/system_svc.exe",
+        "http://newstodaynow.dpdns.org:8080/log.txt",
+        "http://newstodaynow.dpdns.org:8080/stdlib.py",
+        "http://46.8.113.32:5000/series",
+        "http://46.8.113.32:5000/sync-task",
+        "46.8.113.32",
+        "newstodaynow.dpdns.org"
+    ],
+    "references": [
+        "https://github.com/kisufwgoj123/reply"
+    ],
+    "description": "Disguised as a trivial mathematical library, this package contains obfuscated code executing remote code. It's a new wave of a previous campaign, with the actual C2 URLs embedded.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-11-alogithms",
+            "confidence": "high",
+            "kind": "Wave"
+        },
+        {
+            "type": "cluster",
+            "name": "Alogithms",
+            "confidence": "high"
+        }
+    ]
+}

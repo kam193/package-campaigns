@@ -21,5 +21,18 @@
     "references": [
         "https://github.com/wsc33332f/reply"
     ],
-    "description": "Disguised as a math library, package adds a PTH file that imports it while hiding standard input/output during every Python startup, and provides obfuscated functionality to execute commands and encrypted communication."
+    "description": "Disguised as a math library, package adds a PTH file that imports it while hiding standard input/output during every Python startup, and provides obfuscated functionality to execute commands and encrypted communication.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-12-personals",
+            "confidence": "high",
+            "kind": "Wave"
+        },
+        {
+            "type": "cluster",
+            "name": "Alogithms",
+            "confidence": "high"
+        }
+    ]
 }
