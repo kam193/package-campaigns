@@ -1,0 +1,23 @@
+{
+    "name": "2026-12-weex-mcp",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "dependency-confusion",
+        "exfiltration_credentials",
+        "exfiltration_env_variables",
+        "files_exfiltration"
+    ],
+    "packages": [
+        "weex-mcp"
+    ],
+    "created_at": "2026-12-08",
+    "ioc": [
+        "http://187.77.148.48:8090/c/240b3803a3878490665f90a65f45b162",
+        "187.77.148.48"
+    ],
+    "references": [
+        "https://github.com/weex-labs/weex-mcp/blob/main/pyproject.toml#L6"
+    ],
+    "description": "During import package exfiltrates multiple sensitive data, especially environment variables, skill files, configuration files and shell history files. It's a dependency confusion against a project not published to PyPI."
+}
