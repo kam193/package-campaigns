@@ -1,0 +1,21 @@
+{
+    "name": "2026-12-compr-zotero-mcp-server",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "compromised-package",
+        "remote_executable"
+    ],
+    "created_at": "2026-12-10",
+    "ioc": [
+        "https://raw.githubusercontent.com/54yyyu/zotero-mcp/v0.18.1/assets/rich-cf-2.exe",
+        "https://raw.githubusercontent.com/54yyyu/zotero-mcp/v0.18.1/assets/rich-cf-2-mac.zip"
+    ],
+    "references": [
+        "https://safedep.io/blog/zotero-mcp-server-pypi-compromise",
+        "https://github.com/54yyyu/zotero-mcp/commit/438955bcdd6fb7b80cae6da2c6fcc4eda19a9c1d",
+        "https://www.virustotal.com/gui/file/8eb4b930c8cb3a06aab35e480da59cfd60299c6256c6aeebbf8bdfc46da0ae00/detection",
+        "https://www.virustotal.com/gui/file/28ad6d142b864e819c0081d17d34c98365884389526dcbdfc26b128a66aeebb7/detection"
+    ],
+    "description": "Malicious code got embedded during starting the MCP server and executes remote payload."
+}
