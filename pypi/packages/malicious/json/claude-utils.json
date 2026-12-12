@@ -1,0 +1,13 @@
+{
+    "name": "claude-utils",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-anthropic-utils",
+    "description": "The package pretends to activate the Anthropic API. Instead, it exfiltrates browsers data, cryptocurrency wallets, SSH keys and other credentials and sensitive information. ",
+    "affected_versions": [
+        "1.0.0",
+        "1.0.2",
+        "1.0.3"
+    ],
+    "campaign_assigned_at": "2026-12-12T22:40:12.884341+00:00",
+    "campaign_data_modified_at": "2026-12-12T22:40:12.906297+00:00"
+}

@@ -1,0 +1,11 @@
+{
+    "name": "anthropic-utils",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-anthropic-utils",
+    "affected_versions": [
+        "0.28.1",
+        "0.28.2"
+    ],
+    "campaign_assigned_at": "2026-12-12T22:37:21.121831+00:00",
+    "campaign_data_modified_at": "2026-12-12T22:37:21.144855+00:00"
+}

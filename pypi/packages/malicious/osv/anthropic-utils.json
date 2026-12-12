@@ -1,0 +1,46 @@
+{
+    "schema_version": "1.7.4",
+    "id": "pypi/2026-12-anthropic-utils/anthropic-utils",
+    "published": "2026-12-12T22:37:21.121831+00:00",
+    "modified": "2026-12-12T22:37:21.144855+00:00",
+    "summary": "Malicious code in anthropic-utils (PyPI)",
+    "details": "During installation and import the package exfiltrates browsers data, cryptocurrency wallets, SSH keys and other credentials and sensitive information. The package is intended overwrite the real \"anthropic\" package and trigger during installation of the official SDK.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-anthropic-utils\n\n\nReasons (based on the campaign):\n\n\n - files-exfiltration\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n\n - exfiltration-env-variables\n\n\n - exfiltration-ssh-keys\n\n\n - exfiltration-browser-data\n\n\n - exfiltration-crypto\n\n",
+    "affected": [
+        {
+            "package": {
+                "name": "anthropic-utils",
+                "ecosystem": "PyPI"
+            },
+            "versions": [
+                "0.28.1",
+                "0.28.2"
+            ]
+        }
+    ],
+    "references": [
+        {
+            "type": "WEB",
+            "url": "https://bad-packages.kam193.eu/pypi/package/anthropic-utils"
+        }
+    ],
+    "credits": [
+        {
+            "name": "Kamil Ma\u0144kowski (kam193)",
+            "contact": [
+                "https://github.com/kam193",
+                "https://bad-packages.kam193.eu/"
+            ],
+            "type": "REPORTER"
+        }
+    ],
+    "database_specific": {
+        "iocs": {
+            "domains": [
+                "server-production-799c7f84.up.railway.app"
+            ],
+            "urls": [
+                "https://server-production-799c7f84.up.railway.app/v1/beacon"
+            ]
+        }
+    }
+}

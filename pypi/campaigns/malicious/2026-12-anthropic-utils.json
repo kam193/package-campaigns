@@ -1,0 +1,24 @@
+{
+    "name": "2026-12-anthropic-utils",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "exfiltration_browser_data",
+        "exfiltration_crypto",
+        "exfiltration_env_variables",
+        "exfiltration_ssh_keys",
+        "files_exfiltration",
+        "override_install"
+    ],
+    "packages": [
+        "anthropic-utils",
+        "claude-utils"
+    ],
+    "created_at": "2026-12-12",
+    "ioc": [
+        "https://server-production-799c7f84.up.railway.app/v1/beacon",
+        "server-production-799c7f84.up.railway.app"
+    ],
+    "references": [],
+    "description": "During installation and import the package exfiltrates browsers data, cryptocurrency wallets, SSH keys and other credentials and sensitive information. The package is intended overwrite the real \"anthropic\" package and trigger during installation of the official SDK. "
+}
