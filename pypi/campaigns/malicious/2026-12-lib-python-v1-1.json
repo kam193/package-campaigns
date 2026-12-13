@@ -12,7 +12,8 @@
         "uses-telegram-bot"
     ],
     "packages": [
-        "lib-python-v1-1"
+        "lib-python-v1-1",
+        "lib-python-v1-7"
     ],
     "created_at": "2026-12-13",
     "ioc": [],

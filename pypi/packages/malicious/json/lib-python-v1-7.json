@@ -1,0 +1,10 @@
+{
+    "name": "lib-python-v1-7",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-lib-python-v1-1",
+    "affected_versions": [
+        "1.7.1"
+    ],
+    "campaign_assigned_at": "2026-12-13T19:55:04.186259+00:00",
+    "campaign_data_modified_at": "2026-12-13T19:55:04.226680+00:00"
+}
