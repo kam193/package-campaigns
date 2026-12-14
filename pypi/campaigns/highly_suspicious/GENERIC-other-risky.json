@@ -116,6 +116,7 @@
         "stellar-api-core",
         "stptls",
         "suki-zov",
+        "syncbackup-8byte",
         "talebot",
         "telelogs",
         "terminal-tool-py",
