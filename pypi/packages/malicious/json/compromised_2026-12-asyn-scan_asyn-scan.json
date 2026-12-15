@@ -1,0 +1,13 @@
+{
+    "name": "asyn-scan",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-asyn-scan",
+    "created_at": "2026-12-15",
+    "description": "",
+    "affected_versions": [
+        "1.4.3",
+        "1.4.2",
+        "1.4.1",
+        "1.4.0"
+    ]
+}
