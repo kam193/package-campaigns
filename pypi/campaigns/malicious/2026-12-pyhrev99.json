@@ -1,0 +1,23 @@
+{
+    "name": "2026-12-pyhrev99",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "backdoor",
+        "build-backend",
+        "exfiltration_env_variables",
+        "files_exfiltration",
+        "other",
+        "uses-telegram-bot"
+    ],
+    "packages": [
+        "pyhrev100",
+        "pyhrev101",
+        "pyhrev102",
+        "pyhrev99"
+    ],
+    "created_at": "2026-12-16",
+    "ioc": [],
+    "references": [],
+    "description": "A crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation."
+}
