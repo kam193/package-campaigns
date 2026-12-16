@@ -1,0 +1,11 @@
+{
+    "name": "port-thread",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-asyn-scan",
+    "affected_versions": [
+        "1.0",
+        "1.1"
+    ],
+    "campaign_assigned_at": "2026-12-16T16:38:20.520055+00:00",
+    "campaign_data_modified_at": "2026-12-16T16:38:20.552078+00:00"
+}

@@ -13,11 +13,17 @@
         "remote_script",
         "uses-telegram-bot"
     ],
+    "packages": [
+        "port-thread"
+    ],
     "created_at": "2026-12-15",
     "ioc": [
         "https://v17.next.forgejo.org/logical/agent/raw/branch/master/install.sh",
         "https://v17.next.forgejo.org/logical/agent/raw/branch/master/dataset.pkl",
-        "https://v17.next.forgejo.org/logical/agent/raw/branch/master/dist/atila"
+        "https://v17.next.forgejo.org/logical/agent/raw/branch/master/dist/atila",
+        "https://gitea.com/logical/Kamil_Mamkowski/raw/branch/master/dist/atila",
+        "https://gitea.com/logical/Kamil_Mamkowski/raw/branch/master/install.sh",
+        "https://gitea.com/logical/Kamil_Mamkowski/raw/branch/master/kam.pkl"
     ],
     "references": [],
     "description": "During usage, the package downloads and runs an infostealer. It exfiltrates credential files, can execute commands delivered via a Telegram channel, and establishes persistence."

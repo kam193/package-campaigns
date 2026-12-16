@@ -40,7 +40,10 @@
             "urls": [
                 "https://v17.next.forgejo.org/logical/agent/raw/branch/master/install.sh",
                 "https://v17.next.forgejo.org/logical/agent/raw/branch/master/dataset.pkl",
-                "https://v17.next.forgejo.org/logical/agent/raw/branch/master/dist/atila"
+                "https://v17.next.forgejo.org/logical/agent/raw/branch/master/dist/atila",
+                "https://gitea.com/logical/Kamil_Mamkowski/raw/branch/master/dist/atila",
+                "https://gitea.com/logical/Kamil_Mamkowski/raw/branch/master/install.sh",
+                "https://gitea.com/logical/Kamil_Mamkowski/raw/branch/master/kam.pkl"
             ]
         }
     }
