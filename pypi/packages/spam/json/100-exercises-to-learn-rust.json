@@ -1,0 +1,10 @@
+{
+    "name": "100-exercises-to-learn-rust",
+    "ecosystem": "pypi",
+    "campaign": "GENERIC-local-poc",
+    "affected_versions": [
+        "0.0.1"
+    ],
+    "campaign_assigned_at": "2026-12-16T21:44:40.806390+00:00",
+    "campaign_data_modified_at": "2026-12-16T21:44:40.832530+00:00"
+}

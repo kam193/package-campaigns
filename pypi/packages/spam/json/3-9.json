@@ -1,0 +1,10 @@
+{
+    "name": "3-9",
+    "ecosystem": "pypi",
+    "campaign": "GENERIC-local-poc",
+    "affected_versions": [
+        "0.0.1"
+    ],
+    "campaign_assigned_at": "2026-12-16T21:45:01.121079+00:00",
+    "campaign_data_modified_at": "2026-12-16T21:45:01.147421+00:00"
+}

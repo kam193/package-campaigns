@@ -1,0 +1,10 @@
+{
+    "name": "1200km-unpacker",
+    "ecosystem": "pypi",
+    "campaign": "GENERIC-local-poc",
+    "affected_versions": [
+        "0.0.1"
+    ],
+    "campaign_assigned_at": "2026-12-16T21:45:13.691598+00:00",
+    "campaign_data_modified_at": "2026-12-16T21:45:13.715776+00:00"
+}

@@ -7,6 +7,10 @@
         "typosquatting"
     ],
     "packages": [
+        "100-exercises-to-learn-rust",
+        "1200km-unpacker",
+        "3-12",
+        "3-9",
         "alexsecdemo",
         "anduril-lattice-sdk-bufbuild-py",
         "anduril-lattice-sdk-connectrpc-py",
