@@ -1,0 +1,10 @@
+{
+    "name": "pysyshelper201",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-pyhrev99",
+    "affected_versions": [
+        "1.0.4"
+    ],
+    "campaign_assigned_at": "2026-12-17T20:02:41.872490+00:00",
+    "campaign_data_modified_at": "2026-12-17T20:02:41.894745+00:00"
+}

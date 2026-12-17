@@ -14,7 +14,10 @@
         "pyhrev100",
         "pyhrev101",
         "pyhrev102",
-        "pyhrev99"
+        "pyhrev200",
+        "pyhrev201",
+        "pyhrev99",
+        "pysyshelper201"
     ],
     "created_at": "2026-12-16",
     "ioc": [],
