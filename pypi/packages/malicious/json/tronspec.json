@@ -1,0 +1,10 @@
+{
+    "name": "tronspec",
+    "ecosystem": "pypi",
+    "campaign": "2025-04-tronix",
+    "affected_versions": [
+        "0.0.1"
+    ],
+    "campaign_assigned_at": "2026-12-17T07:46:18.165194+00:00",
+    "campaign_data_modified_at": "2026-12-17T07:46:22.714872+00:00"
+}
