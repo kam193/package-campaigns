@@ -1,0 +1,15 @@
+{
+    "name": "Asyn Scan",
+    "campaigns": [
+        {
+            "type": "campaign",
+            "name": "2026-12-asyn-scan",
+            "confidence": "high"
+        },
+        {
+            "type": "campaign",
+            "name": "2026-12-greeting-color",
+            "confidence": "high"
+        }
+    ]
+}

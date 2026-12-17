@@ -26,5 +26,18 @@
         "https://gitea.com/logical/Kamil_Mamkowski/raw/branch/master/kam.pkl"
     ],
     "references": [],
-    "description": "During usage, the package downloads and runs an infostealer. It exfiltrates credential files, can execute commands delivered via a Telegram channel, and establishes persistence."
+    "description": "During usage, the package downloads and runs an infostealer. It exfiltrates credential files, can execute commands delivered via a Telegram channel, and establishes persistence.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-12-greeting-color",
+            "confidence": "high",
+            "kind": "Actor"
+        },
+        {
+            "type": "cluster",
+            "name": "Asyn Scan",
+            "confidence": "high"
+        }
+    ]
 }
