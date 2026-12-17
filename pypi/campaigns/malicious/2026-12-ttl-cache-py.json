@@ -1,0 +1,22 @@
+{
+    "name": "2026-12-ttl-cache-py",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "exfiltration_env_variables",
+        "files_exfiltration",
+        "remote_script",
+        "sandbox-detection"
+    ],
+    "packages": [
+        "httpx-retry-kit",
+        "request-id-logging",
+        "ttl-cache-py"
+    ],
+    "created_at": "2026-12-17",
+    "ioc": [
+        "tp-config-v3.dep-refresh-4172.workers.dev"
+    ],
+    "references": [],
+    "description": "During import the package fingerprints the environment and exfiltrates sensitive files based on the list from C2. Eventually it can also execute code downloaded from C2 server. "
+}

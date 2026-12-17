@@ -1,0 +1,10 @@
+{
+    "name": "request-id-logging",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-ttl-cache-py",
+    "affected_versions": [
+        "1.6.0"
+    ],
+    "campaign_assigned_at": "2026-12-17T07:09:11.630678+00:00",
+    "campaign_data_modified_at": "2026-12-17T07:09:11.651739+00:00"
+}
