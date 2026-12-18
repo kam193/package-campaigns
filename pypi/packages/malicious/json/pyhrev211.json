@@ -1,0 +1,10 @@
+{
+    "name": "pyhrev211",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-pyhrev99",
+    "affected_versions": [
+        "1.0.0"
+    ],
+    "campaign_assigned_at": "2026-12-18T20:49:22.273535+00:00",
+    "campaign_data_modified_at": "2026-12-18T20:49:22.291148+00:00"
+}
