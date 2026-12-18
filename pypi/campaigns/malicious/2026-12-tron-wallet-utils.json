@@ -12,6 +12,7 @@
     ],
     "packages": [
         "bip39-utils",
+        "defi-signer-utils",
         "eth-account-utils",
         "eth-keychain-utils",
         "eth-keystore-utils",
@@ -27,7 +28,8 @@
     ],
     "created_at": "2026-12-18",
     "ioc": [
-        "b1twallet.org"
+        "b1twallet.org",
+        "https://b1twallet.org/px?d="
     ],
     "references": [],
     "description": "Package exfiltrates env variables, credential files and clipboard content, with the focus on cryptocurrency-related data, like seeds and wallet private keys."
