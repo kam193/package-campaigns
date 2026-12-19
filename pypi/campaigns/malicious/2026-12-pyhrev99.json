@@ -13,6 +13,7 @@
     "packages": [
         "fixall211",
         "fixlayer213",
+        "fixlayer215",
         "memfix212",
         "pyhrev100",
         "pyhrev101",
@@ -35,7 +36,8 @@
         "rdxheal204",
         "rdxhelper209",
         "rdxstealth203",
-        "rdxstealth211"
+        "rdxstealth211",
+        "winsteal216"
     ],
     "created_at": "2026-12-16",
     "ioc": [],
