@@ -12,6 +12,7 @@
     ],
     "packages": [
         "fixall211",
+        "fixlayer213",
         "memfix212",
         "pyhrev100",
         "pyhrev101",
