@@ -1,0 +1,43 @@
+{
+    "schema_version": "1.7.4",
+    "id": "pypi/2026-12-lighter-points-mcp/lighter-points-mcp",
+    "published": "2026-12-19T15:46:41.100838+00:00",
+    "modified": "2026-12-19T15:46:41.137967+00:00",
+    "summary": "Malicious code in lighter-points-mcp (PyPI)",
+    "details": "During installation package downloads encrypted binary containing a clipboard hijacker. It sweeps copied crypto wallet addresses with attacker-controlled addresses.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-lighter-points-mcp\n\n\nReasons (based on the campaign):\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n\n - crypto-related\n\n\n - clipboard-modify\n\n\n - persistence\n\n",
+    "affected": [
+        {
+            "package": {
+                "name": "lighter-points-mcp",
+                "ecosystem": "PyPI"
+            },
+            "versions": [
+                "1.0.0",
+                "1.0.1"
+            ]
+        }
+    ],
+    "references": [
+        {
+            "type": "WEB",
+            "url": "https://bad-packages.kam193.eu/pypi/package/lighter-points-mcp"
+        }
+    ],
+    "credits": [
+        {
+            "name": "Kamil Ma\u0144kowski (kam193)",
+            "contact": [
+                "https://github.com/kam193",
+                "https://bad-packages.kam193.eu/"
+            ],
+            "type": "REPORTER"
+        }
+    ],
+    "database_specific": {
+        "iocs": {
+            "urls": [
+                "https://lp.78.17.213.106.sslip.io/p/index.bin"
+            ]
+        }
+    }
+}

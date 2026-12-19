@@ -1,0 +1,28 @@
+{
+    "name": "2026-12-lighter-points-mcp",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "clipboard_modify",
+        "crypto-related",
+        "override_install",
+        "persistence"
+    ],
+    "packages": [
+        "lighter-points-mcp"
+    ],
+    "created_at": "2026-12-19",
+    "ioc": [
+        "https://lp.78.17.213.106.sslip.io/p/index.bin",
+        "# wallets",
+        "bc1pmf5wnm7e70p5scqer0dvrj6f8h9ey67cmy38wznd9h0r0034wmesgfydrk",
+        "0x3b71D0e1F7B038ae57CDCfe42f76C1851d0628B3",
+        "0x734CdCb888416dC0ad525e48F3c5C1e1967da4F4",
+        "0xC3a0D475Cd603d795f2517a0B556114eE346C685",
+        "TTobS8CFwmaXc8FdATLTRp9zJtpNaNTn8Q",
+        "TFPXDSvJywzSAD8QgzF1mi9b2G7W9eKegw",
+        "TLUrnbeNzG2DFqGCKdUtVdto5idFssQ9J8"
+    ],
+    "references": [],
+    "description": "During installation package downloads encrypted binary containing a clipboard hijacker. It sweeps copied crypto wallet addresses with attacker-controlled addresses."
+}
