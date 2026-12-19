@@ -1,0 +1,16 @@
+{
+    "name": "2026-12-textmint",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "obfuscation",
+        "sandbox-detection"
+    ],
+    "packages": [
+        "textmint"
+    ],
+    "created_at": "2026-12-19",
+    "ioc": [],
+    "references": [],
+    "description": "During import, package runs obfuscated code. It performs anti-analysis checks and injects an encrypted payload to process memory. The malicious action is done only if there is a running Discord process suggesting infostealer activities, but the final payload seems to be broken in analyzed version."
+}
