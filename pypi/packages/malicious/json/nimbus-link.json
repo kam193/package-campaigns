@@ -1,0 +1,10 @@
+{
+    "name": "nimbus-link",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-qorin-ui",
+    "affected_versions": [
+        "1.0.0"
+    ],
+    "campaign_assigned_at": "2026-12-19T11:03:23.999292+00:00",
+    "campaign_data_modified_at": "2026-12-19T11:04:08.583401+00:00"
+}
