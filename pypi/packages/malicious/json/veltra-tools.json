@@ -1,0 +1,10 @@
+{
+    "name": "veltra-tools",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-qorin-ui",
+    "affected_versions": [
+        "1.0.0"
+    ],
+    "campaign_assigned_at": "2026-12-19T10:53:45.290719+00:00",
+    "campaign_data_modified_at": "2026-12-19T10:53:45.335005+00:00"
+}

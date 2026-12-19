@@ -1,0 +1,33 @@
+{
+    "name": "2026-12-qorin-ui",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "c2-in-blockchain",
+        "exfiltration_browser_data",
+        "exfiltration_crypto",
+        "exfiltration_env_variables",
+        "files_exfiltration",
+        "override_install",
+        "peristence_autorun",
+        "persistence"
+    ],
+    "packages": [
+        "cobalt-sync",
+        "driftlink",
+        "hexrelay",
+        "nexo-utils",
+        "orbit-sync",
+        "pexalink",
+        "qorin-ui",
+        "qorin-widgets",
+        "quartz-tools",
+        "veltra-tools"
+    ],
+    "created_at": "2026-12-19",
+    "ioc": [],
+    "references": [
+        "https://polygonscan.com/address/0xc1dc7c283c4203f68afacec030dd2b761b1f6e46"
+    ],
+    "description": "During installation, the code ensures persistence and exfiltrates data related to cryptocurrencies and git credentials from files, browser extensions and dotenv files. The exfiltration point is stored in blockchain transaction data. "
+}

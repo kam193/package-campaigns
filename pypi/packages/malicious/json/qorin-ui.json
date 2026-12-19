@@ -1,0 +1,11 @@
+{
+    "name": "qorin-ui",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-qorin-ui",
+    "affected_versions": [
+        "1.0.0",
+        "1.2.3"
+    ],
+    "campaign_assigned_at": "2026-12-19T10:31:47.986980+00:00",
+    "campaign_data_modified_at": "2026-12-19T10:31:48.018908+00:00"
+}
