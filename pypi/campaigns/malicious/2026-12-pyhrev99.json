@@ -11,6 +11,7 @@
         "uses-telegram-bot"
     ],
     "packages": [
+        "memfix212",
         "pyhrev100",
         "pyhrev101",
         "pyhrev102",
@@ -27,7 +28,8 @@
         "pyhrev211",
         "pyhrev99",
         "pysyshelper201",
-        "rdxheal202"
+        "rdxheal202",
+        "rdxstealth211"
     ],
     "created_at": "2026-12-16",
     "ioc": [],
