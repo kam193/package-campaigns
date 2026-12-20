@@ -4,8 +4,9 @@
     "campaign": "GENERIC-other-risky",
     "affected_versions": [
         "0.1.3",
-        "0.1.4"
+        "0.1.4",
+        "0.1.5"
     ],
     "campaign_assigned_at": "2026-12-19T15:55:58.918186+00:00",
-    "campaign_data_modified_at": "2026-12-19T15:55:58.946459+00:00"
+    "campaign_data_modified_at": "2026-12-20T04:15:46.933652+00:00"
 }
