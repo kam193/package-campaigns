@@ -1,0 +1,10 @@
+{
+    "name": "belighivee",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-belig",
+    "affected_versions": [
+        "0.0.1"
+    ],
+    "campaign_assigned_at": "2026-12-20T10:53:09.331916+00:00",
+    "campaign_data_modified_at": "2026-12-20T10:53:09.351474+00:00"
+}

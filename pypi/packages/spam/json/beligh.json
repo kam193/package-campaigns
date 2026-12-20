@@ -1,0 +1,10 @@
+{
+    "name": "beligh",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-belig",
+    "affected_versions": [
+        "0.0.1"
+    ],
+    "campaign_assigned_at": "2026-12-20T10:52:21.466590+00:00",
+    "campaign_data_modified_at": "2026-12-20T10:52:21.489099+00:00"
+}
