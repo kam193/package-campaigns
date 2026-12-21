@@ -1,0 +1,23 @@
+{
+    "name": "2026-12-deploykite",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "abuses-pth",
+        "basic_exfiltration",
+        "remote_script",
+        "sandbox-detection"
+    ],
+    "packages": [
+        "deploykite"
+    ],
+    "created_at": "2026-12-21",
+    "ioc": [
+        "https://van-audience-experienced-laundry.trycloudflare.com/p",
+        "van-audience-experienced-laundry.trycloudflare.com",
+        "https://api.alvari.xyz:8443/p",
+        "api.alvari.xyz"
+    ],
+    "references": [],
+    "description": "During installation, and later on every Python startup via PTH file, package fingerprints the environment and, in non-sandbox environments, contacts the C2 server to execute remote code."
+}
