@@ -9,7 +9,10 @@
         "sandbox-detection"
     ],
     "packages": [
-        "deploykite"
+        "buildforge-cli",
+        "ci-warden",
+        "deploykite",
+        "stagecraft-ci"
     ],
     "created_at": "2026-12-21",
     "ioc": [
