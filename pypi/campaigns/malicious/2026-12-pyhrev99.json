@@ -52,5 +52,13 @@
     "created_at": "2026-12-16",
     "ioc": [],
     "references": [],
-    "description": "A crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation."
+    "description": "A crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-12-tg-hosting-utils",
+            "confidence": "high",
+            "kind": "Wave"
+        }
+    ]
 }

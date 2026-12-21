@@ -1,0 +1,26 @@
+{
+    "name": "2026-12-tg-hosting-utils",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "exfiltration_env_variables",
+        "files_exfiltration",
+        "override_install",
+        "uses-telegram-bot"
+    ],
+    "packages": [
+        "tg-hosting-utils"
+    ],
+    "created_at": "2026-12-21",
+    "ioc": [],
+    "references": [],
+    "description": "During installation, the package exfiltrates sensitive files and env variables.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-12-pyhrev99",
+            "confidence": "high",
+            "kind": "Wave"
+        }
+    ]
+}
