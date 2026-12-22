@@ -1,0 +1,10 @@
+{
+    "name": "wsebetvsex",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-wsebetvsex",
+    "affected_versions": [
+        "1.2.0"
+    ],
+    "campaign_assigned_at": "2026-12-22T21:09:27.230777+00:00",
+    "campaign_data_modified_at": "2026-12-22T21:09:27.254156+00:00"
+}
