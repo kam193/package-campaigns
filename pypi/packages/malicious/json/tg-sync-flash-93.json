@@ -1,0 +1,10 @@
+{
+    "name": "tg-sync-flash-93",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-tg-hosting-utils",
+    "affected_versions": [
+        "0.1.0"
+    ],
+    "campaign_assigned_at": "2026-12-23T08:18:26.450022+00:00",
+    "campaign_data_modified_at": "2026-12-23T08:18:26.471666+00:00"
+}
