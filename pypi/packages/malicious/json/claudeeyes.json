@@ -1,0 +1,13 @@
+{
+    "name": "claudeeyes",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-claudeeyes",
+    "affected_versions": [
+        "1.0.4",
+        "1.0.5",
+        "1.1.0",
+        "1.2.0"
+    ],
+    "campaign_assigned_at": "2026-12-23T20:08:05.888848+00:00",
+    "campaign_data_modified_at": "2026-12-23T20:08:05.916308+00:00"
+}

@@ -1,0 +1,25 @@
+{
+    "name": "2026-12-claudeeyes",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "RAT",
+        "abuses-pth",
+        "exfiltration_credentials",
+        "exfiltration_ssh_keys",
+        "files_exfiltration",
+        "obfuscation",
+        "persistence",
+        "sandbox-detection"
+    ],
+    "packages": [
+        "claudeeyes"
+    ],
+    "created_at": "2026-12-23",
+    "ioc": [
+        "https://hearing-loading-royal-arrivals.trycloudflare.com/c",
+        "hearing-loading-royal-arrivals.trycloudflare.com"
+    ],
+    "references": [],
+    "description": "Importing the package exfiltrates credentials, sensitive files, SSH keys. Code also establishes persistence and polls for commands to execute."
+}
