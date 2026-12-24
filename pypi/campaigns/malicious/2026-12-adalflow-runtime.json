@@ -1,0 +1,27 @@
+{
+    "name": "2026-12-adalflow-runtime",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "abuses-pth",
+        "exfiltration_browser_data",
+        "exfiltration_credentials",
+        "exfiltration_crypto",
+        "exfiltration_env_variables",
+        "files_exfiltration",
+        "infostealer",
+        "obfuscation",
+        "persistence"
+    ],
+    "packages": [
+        "adalflow-runtime",
+        "zz-probe-387217693"
+    ],
+    "created_at": "2026-12-24",
+    "ioc": [
+        "holy-band-7e3d.absolutelynotmalwaresite.workers.dev",
+        "actlynotmalwaresite.ddns.net"
+    ],
+    "references": [],
+    "description": "Package \"adalflow\" was compromised. As fallback, the malicious payload is hidden in metadata of another packages, e.g. \"adalflow-runtime\". The payload exfiltrates credentials, sensitive env variables, cryptowallet secrets, browsers data and more."
+}

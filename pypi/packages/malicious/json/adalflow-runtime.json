@@ -1,0 +1,16 @@
+{
+    "name": "adalflow-runtime",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-adalflow-runtime",
+    "affected_versions": [
+        "0.499485.0",
+        "0.499486.0",
+        "0.1798150875.0",
+        "0.1798153140.0",
+        "0.1798153224.0",
+        "0.1798153762.0",
+        "0.1798154024.0"
+    ],
+    "campaign_assigned_at": "2026-12-24T23:42:26.951249+00:00",
+    "campaign_data_modified_at": "2026-12-24T23:42:26.964963+00:00"
+}
