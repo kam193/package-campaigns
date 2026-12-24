@@ -1,10 +1,10 @@
 {
     "schema_version": "1.7.4",
-    "id": "pypi/2026-12-pyhrev99/tg-pyhost-sync-2",
-    "published": "2026-12-24T15:16:02.423522+00:00",
-    "modified": "2026-12-24T15:28:14.404278+00:00",
+    "id": "pypi/2026-12-tg-hosting-utils/tg-pyhost-sync-2",
+    "published": "2026-12-24T17:24:48.480986+00:00",
+    "modified": "2026-12-24T17:24:48.488007+00:00",
     "summary": "Malicious code in tg-pyhost-sync-2 (PyPI)",
-    "details": "A crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-pyhrev99\n\n\nReasons (based on the campaign):\n\n\n - backdoor\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - other\n\n\n - uses-telegram-bot\n\n\n - build-backend\n\n",
+    "details": "During installation, the package exfiltrates sensitive files and env variables.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-tg-hosting-utils\n\n\nReasons (based on the campaign):\n\n\n - files-exfiltration\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n\n - exfiltration-env-variables\n\n\n - uses-telegram-bot\n\n",
     "affected": [
         {
             "package": {
