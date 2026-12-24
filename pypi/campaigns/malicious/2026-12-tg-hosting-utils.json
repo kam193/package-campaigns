@@ -9,6 +9,14 @@
         "uses-telegram-bot"
     ],
     "packages": [
+        "tg-cyber-sync-2",
+        "tg-flash-cloud-100",
+        "tg-flash-cloud-101",
+        "tg-flash-cloud-102",
+        "tg-flash-cloud-94",
+        "tg-flash-cloud-96",
+        "tg-flash-cloud-97",
+        "tg-flash-cloud-99",
         "tg-host-helper-99",
         "tg-hosting-utils",
         "tg-sync-flash-88",

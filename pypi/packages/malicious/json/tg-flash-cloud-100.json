@@ -1,0 +1,10 @@
+{
+    "name": "tg-flash-cloud-100",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-tg-hosting-utils",
+    "affected_versions": [
+        "0.1.0"
+    ],
+    "campaign_assigned_at": "2026-12-24T11:20:51.116329+00:00",
+    "campaign_data_modified_at": "2026-12-24T11:20:51.119572+00:00"
+}
