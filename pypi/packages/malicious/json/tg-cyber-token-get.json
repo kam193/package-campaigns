@@ -1,0 +1,10 @@
+{
+    "name": "tg-cyber-token-get",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-tg-hosting-utils",
+    "affected_versions": [
+        "0.1.0"
+    ],
+    "campaign_assigned_at": "2026-12-24T12:21:11.564758+00:00",
+    "campaign_data_modified_at": "2026-12-24T12:21:11.578990+00:00"
+}

@@ -10,6 +10,7 @@
     ],
     "packages": [
         "tg-cyber-sync-2",
+        "tg-cyber-token-get",
         "tg-flash-cloud-100",
         "tg-flash-cloud-101",
         "tg-flash-cloud-102",
