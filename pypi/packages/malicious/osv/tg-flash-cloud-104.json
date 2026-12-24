@@ -1,0 +1,35 @@
+{
+    "schema_version": "1.7.4",
+    "id": "pypi/2026-12-tg-hosting-utils/tg-flash-cloud-104",
+    "published": "2026-12-24T11:37:58.745397+00:00",
+    "modified": "2026-12-24T11:38:10.124729+00:00",
+    "summary": "Malicious code in tg-flash-cloud-104 (PyPI)",
+    "details": "During installation, the package exfiltrates sensitive files and env variables.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-tg-hosting-utils\n\n\nReasons (based on the campaign):\n\n\n - files-exfiltration\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n\n - exfiltration-env-variables\n\n\n - uses-telegram-bot\n\n",
+    "affected": [
+        {
+            "package": {
+                "name": "tg-flash-cloud-104",
+                "ecosystem": "PyPI"
+            },
+            "versions": [
+                "0.1.0"
+            ]
+        }
+    ],
+    "references": [
+        {
+            "type": "WEB",
+            "url": "https://bad-packages.kam193.eu/pypi/package/tg-flash-cloud-104"
+        }
+    ],
+    "credits": [
+        {
+            "name": "Kamil Ma\u0144kowski (kam193)",
+            "contact": [
+                "https://github.com/kam193",
+                "https://bad-packages.kam193.eu/"
+            ],
+            "type": "REPORTER"
+        }
+    ]
+}
