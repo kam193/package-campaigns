@@ -2,9 +2,9 @@
     "schema_version": "1.7.4",
     "id": "pypi/2026-12-adalflow-runtime/adalflow-runtime",
     "published": "2026-12-24T23:42:26.951249+00:00",
-    "modified": "2026-12-24T23:42:26.964963+00:00",
+    "modified": "2026-12-25T00:13:15.623229+00:00",
     "summary": "Malicious code in adalflow-runtime (PyPI)",
-    "details": "Package \"adalflow\" was compromised. As fallback, the malicious payload is hidden in metadata of another packages, e.g. \"adalflow-runtime\". The payload exfiltrates credentials, sensitive env variables, cryptowallet secrets, browsers data and more.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-adalflow-runtime\n\n\nReasons (based on the campaign):\n\n\n - infostealer\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - obfuscation\n\n\n - exfiltration-browser-data\n\n\n - exfiltration-crypto\n\n\n - exfiltration-credentials\n\n\n - persistence\n\n\n - abuses-pth\n\n",
+    "details": "Package \"adalflow\" was compromised. As a fallback, the malicious payload is hidden in the metadata of another package, e.g. \"adalflow-runtime\", and further name-similar packages with malicious payloads were published from the compromised account.  The payload exfiltrates credentials, sensitive env variables, cryptowallet secrets, browser data, and more.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-adalflow-runtime\n\n\nReasons (based on the campaign):\n\n\n - infostealer\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - obfuscation\n\n\n - exfiltration-browser-data\n\n\n - exfiltration-crypto\n\n\n - exfiltration-credentials\n\n\n - persistence\n\n\n - abuses-pth\n\n",
     "affected": [
         {
             "package": {
@@ -43,6 +43,9 @@
             "domains": [
                 "holy-band-7e3d.absolutelynotmalwaresite.workers.dev",
                 "actlynotmalwaresite.ddns.net"
+            ],
+            "urls": [
+                "https://holy-band-7e3d.absolutelynotmalwaresite.workers.dev/adalflow/1.1.9/boot.py"
             ]
         }
     }

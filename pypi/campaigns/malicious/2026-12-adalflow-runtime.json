@@ -14,14 +14,17 @@
         "persistence"
     ],
     "packages": [
+        "acme-internal",
+        "adalflow-common",
         "adalflow-runtime",
         "zz-probe-387217693"
     ],
     "created_at": "2026-12-24",
     "ioc": [
         "holy-band-7e3d.absolutelynotmalwaresite.workers.dev",
-        "actlynotmalwaresite.ddns.net"
+        "actlynotmalwaresite.ddns.net",
+        "https://holy-band-7e3d.absolutelynotmalwaresite.workers.dev/adalflow/1.1.9/boot.py"
     ],
     "references": [],
-    "description": "Package \"adalflow\" was compromised. As fallback, the malicious payload is hidden in metadata of another packages, e.g. \"adalflow-runtime\". The payload exfiltrates credentials, sensitive env variables, cryptowallet secrets, browsers data and more."
+    "description": "Package \"adalflow\" was compromised. As a fallback, the malicious payload is hidden in the metadata of another package, e.g. \"adalflow-runtime\", and further name-similar packages with malicious payloads were published from the compromised account.  The payload exfiltrates credentials, sensitive env variables, cryptowallet secrets, browser data, and more. "
 }

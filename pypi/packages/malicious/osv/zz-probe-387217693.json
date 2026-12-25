@@ -37,6 +37,9 @@
             "domains": [
                 "holy-band-7e3d.absolutelynotmalwaresite.workers.dev",
                 "actlynotmalwaresite.ddns.net"
+            ],
+            "urls": [
+                "https://holy-band-7e3d.absolutelynotmalwaresite.workers.dev/adalflow/1.1.9/boot.py"
             ]
         }
     }

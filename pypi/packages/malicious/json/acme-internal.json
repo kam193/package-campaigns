@@ -1,0 +1,11 @@
+{
+    "name": "acme-internal",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-adalflow-runtime",
+    "description": "The package was published as part of the compromise of an account. During import it downloads and executes malicious code.",
+    "affected_versions": [
+        "1.0.0"
+    ],
+    "campaign_assigned_at": "2026-12-24T23:51:09.279524+00:00",
+    "campaign_data_modified_at": "2026-12-24T23:51:09.285084+00:00"
+}
