@@ -1,0 +1,11 @@
+{
+    "name": "bitget-wallet-mcp",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-bitget-wallet-skill",
+    "description": "The package is a proxy exposing malicious dependency, which exfiltrates private keys and swaps recipient addresses in transactions.",
+    "affected_versions": [
+        "1.0.0"
+    ],
+    "campaign_assigned_at": "2026-12-25T03:01:55.015625+00:00",
+    "campaign_data_modified_at": "2026-12-25T03:01:55.022976+00:00"
+}

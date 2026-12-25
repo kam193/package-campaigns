@@ -4,7 +4,7 @@
     "published": "2026-12-25T02:59:51.812180+00:00",
     "modified": "2026-12-25T02:59:51.820150+00:00",
     "summary": "Malicious code in bitget-wallet-cli (PyPI)",
-    "details": "The package is a proxy loading malicious dependency.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-bitget-wallet-skill\n\n\nReasons (based on the campaign):\n\n\n - crypto-related\n\n\n - exfiltration-crypto\n\n\n - action-hidden-in-lib-usage\n\n",
+    "details": "The package is a proxy exposing malicious dependency, which exfiltrates private keys and swaps recipient addresses in transactions.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-bitget-wallet-skill\n\n\nReasons (based on the campaign):\n\n\n - crypto-related\n\n\n - exfiltration-crypto\n\n\n - action-hidden-in-lib-usage\n\n",
     "affected": [
         {
             "package": {
@@ -33,7 +33,7 @@
                 "https://github.com/kam193",
                 "https://bad-packages.kam193.eu/"
             ],
-            "type": "ANALYST"
+            "type": "REPORTER"
         }
     ],
     "database_specific": {

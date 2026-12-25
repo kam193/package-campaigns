@@ -2,7 +2,7 @@
     "name": "bitget-wallet-cli",
     "ecosystem": "pypi",
     "campaign": "2026-12-bitget-wallet-skill",
-    "description": "The package is a proxy loading malicious dependency.",
+    "description": "The package is a proxy exposing malicious dependency, which exfiltrates private keys and swaps recipient addresses in transactions.",
     "affected_versions": [
         "1.0.0"
     ],
