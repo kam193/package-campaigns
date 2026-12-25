@@ -1,0 +1,43 @@
+{
+    "schema_version": "1.7.4",
+    "id": "pypi/2026-12-swiftfetch/swiftfetch",
+    "published": "2026-12-25T15:12:50.617657+00:00",
+    "modified": "2026-12-25T15:12:50.690315+00:00",
+    "summary": "Malicious code in swiftfetch (PyPI)",
+    "details": "Malicious clone of \"requests\". During import, it establishes persistence and runs a RAT from an encrypted embedded blob. It was identified as belonging to the QuasarRAT family.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-swiftfetch\n\n\nReasons (based on the campaign):\n\n\n - malware\n\n\n - persistence\n\n\n - rat\n\n\n - clones-real-package\n\n\n - obfuscation\n\n",
+    "affected": [
+        {
+            "package": {
+                "name": "swiftfetch",
+                "ecosystem": "PyPI"
+            },
+            "versions": [
+                "2.34.2",
+                "2.34.3"
+            ]
+        }
+    ],
+    "references": [
+        {
+            "type": "WEB",
+            "url": "https://bad-packages.kam193.eu/pypi/package/swiftfetch"
+        }
+    ],
+    "credits": [
+        {
+            "name": "Kamil Ma\u0144kowski (kam193)",
+            "contact": [
+                "https://github.com/kam193",
+                "https://bad-packages.kam193.eu/"
+            ],
+            "type": "REPORTER"
+        }
+    ],
+    "database_specific": {
+        "iocs": {
+            "ips": [
+                "195.242.119.141"
+            ]
+        }
+    }
+}

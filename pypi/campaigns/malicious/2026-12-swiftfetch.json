@@ -1,0 +1,21 @@
+{
+    "name": "2026-12-swiftfetch",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "RAT",
+        "clones_real_package",
+        "malware",
+        "obfuscation",
+        "persistence"
+    ],
+    "packages": [
+        "swiftfetch"
+    ],
+    "created_at": "2026-12-25",
+    "ioc": [
+        "195.242.119.141"
+    ],
+    "references": [],
+    "description": "Malicious clone of \"requests\". During import, it establishes persistence and runs a RAT from an encrypted embedded blob. It was identified as belonging to the QuasarRAT family."
+}
