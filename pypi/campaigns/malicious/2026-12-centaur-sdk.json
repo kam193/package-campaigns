@@ -1,0 +1,16 @@
+{
+    "name": "2026-12-centaur-sdk",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "dependency-confusion",
+        "exfiltration_env_variables"
+    ],
+    "packages": [
+        "centaur-sdk"
+    ],
+    "created_at": "2026-12-25",
+    "ioc": [],
+    "references": [],
+    "description": "During installation, package exfiltrates environmental variables. It appears to be targeting a package available only as Github repository."
+}

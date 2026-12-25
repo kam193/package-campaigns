@@ -1,7 +1,7 @@
 {
     "name": "centaur-sdk",
     "ecosystem": "pypi",
-    "campaign": "GENERIC-standard-pypi-install-pentest",
+    "campaign": "2026-12-centaur-sdk",
     "affected_versions": [
         "0.0.1",
         "0.1.0",
@@ -10,6 +10,6 @@
         "1.0.0",
         "1.0.1"
     ],
-    "campaign_assigned_at": "2026-12-25T08:33:01.115985+00:00",
-    "campaign_data_modified_at": "2026-12-25T08:33:28.457078+00:00"
+    "campaign_assigned_at": "2026-12-25T12:55:09.484829+00:00",
+    "campaign_data_modified_at": "2026-12-25T12:55:09.491660+00:00"
 }
