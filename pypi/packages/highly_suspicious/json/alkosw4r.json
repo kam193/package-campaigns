@@ -1,0 +1,11 @@
+{
+    "name": "alkosw4r",
+    "ecosystem": "pypi",
+    "campaign": "GENERIC-other-risky",
+    "description": "It appears to be a tool for silently retrieving AI-generated answers based on screenshots, in situations when it's not allowed.",
+    "affected_versions": [
+        "1.0.0"
+    ],
+    "campaign_assigned_at": "2026-12-26T09:15:02.849600+00:00",
+    "campaign_data_modified_at": "2026-12-26T09:15:02.862054+00:00"
+}
