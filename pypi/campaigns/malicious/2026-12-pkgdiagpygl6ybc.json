@@ -1,0 +1,16 @@
+{
+    "name": "2026-12-pkgdiagpygl6ybc",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "basic_exfiltration",
+        "targetted-attack"
+    ],
+    "packages": [
+        "pkgdiagpygl6ybc"
+    ],
+    "created_at": "2026-12-26",
+    "ioc": [],
+    "references": [],
+    "description": "Package fingerprints execution environment and seems to target execution inside the OpenAI/ChatGPT sandboxed environment. Collected information is printed on the standard output."
+}
