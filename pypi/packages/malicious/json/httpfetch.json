@@ -1,0 +1,13 @@
+{
+    "name": "httpfetch",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-httpfetch",
+    "affected_versions": [
+        "1.0.0",
+        "1.1.0",
+        "2.0.0",
+        "2.1.0"
+    ],
+    "campaign_assigned_at": "2026-12-26T14:32:42.525514+00:00",
+    "campaign_data_modified_at": "2026-12-26T14:32:42.534763+00:00"
+}

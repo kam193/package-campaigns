@@ -17,5 +17,12 @@
         "195.242.119.141"
     ],
     "references": [],
-    "description": "Malicious clone of \"requests\". During import, it establishes persistence and runs a RAT from an encrypted embedded blob. It was identified as belonging to the QuasarRAT family."
+    "description": "Malicious clone of \"requests\". During import, it establishes persistence and runs a RAT from an encrypted embedded blob. It was identified as belonging to the QuasarRAT family.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-12-httpfetch",
+            "confidence": "high"
+        }
+    ]
 }

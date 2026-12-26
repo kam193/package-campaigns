@@ -1,0 +1,32 @@
+{
+    "name": "2026-12-httpfetch",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "RAT",
+        "clones_real_package",
+        "exfiltration_browser_data",
+        "exfiltration_crypto",
+        "infostealer",
+        "malware",
+        "native-extension",
+        "obfuscation"
+    ],
+    "packages": [
+        "httpfetch"
+    ],
+    "created_at": "2026-12-26",
+    "ioc": [
+        "195.242.119.141",
+        "micwinsrvres.duckdns.org"
+    ],
+    "references": [],
+    "description": "Clone of a legitimate library with embedded malware. Activation happens on calling a special function, which triggers a loader hidden in the native extension module. It reconstructs malware from encrypted chunks. It uses the Donut loader to embed QuasarRAT in another process memory, establishes persistence, exfiltrates browsers data and seems to sweep cryptocurrency addresses. ",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-12-swiftfetch",
+            "confidence": "high"
+        }
+    ]
+}
