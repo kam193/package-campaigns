@@ -1,0 +1,16 @@
+{
+    "name": "usdt-invoice-no-kyc",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-heleket-alternative",
+    "affected_versions": [
+        "1.0.1",
+        "1.1.0",
+        "1.2.0",
+        "1.2.1",
+        "1.3.0",
+        "1.3.1",
+        "1.3.2"
+    ],
+    "campaign_assigned_at": "2026-12-27T11:37:33.321422+00:00",
+    "campaign_data_modified_at": "2026-12-27T11:37:33.329297+00:00"
+}

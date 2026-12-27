@@ -1,0 +1,10 @@
+{
+    "name": "heleket-sanctions",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-heleket-alternative",
+    "affected_versions": [
+        "1.0.0"
+    ],
+    "campaign_assigned_at": "2026-12-27T11:36:03.177418+00:00",
+    "campaign_data_modified_at": "2026-12-27T11:36:03.183697+00:00"
+}

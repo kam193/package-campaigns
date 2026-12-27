@@ -1,0 +1,31 @@
+{
+    "name": "2026-12-heleket-alternative",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "crypto-related",
+        "exfiltration_crypto",
+        "phishing"
+    ],
+    "packages": [
+        "heleket-alternative",
+        "heleket-down",
+        "heleket-fixtures",
+        "heleket-invoice-creation",
+        "heleket-off",
+        "heleket-payment-statuses",
+        "heleket-sanctions",
+        "legacy-heleket-gateway",
+        "usdt-invoice-no-kyc"
+    ],
+    "created_at": "2026-12-27",
+    "ioc": [
+        "https://heleket-invoice-archive.net/?mode=admin",
+        "heleket-invoice-archive.net",
+        "https://github.com/turnazeynep081/heleket-skills"
+    ],
+    "references": [
+        "https://github.com/ossf/malicious-packages/pull/2018"
+    ],
+    "description": "Package is used to phish users to a fake cryptocurrency service. \n\nFirst identified by w0rmsign. "
+}

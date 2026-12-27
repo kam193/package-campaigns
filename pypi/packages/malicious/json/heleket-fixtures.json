@@ -1,0 +1,14 @@
+{
+    "name": "heleket-fixtures",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-heleket-alternative",
+    "affected_versions": [
+        "1.0.0",
+        "1.0.1",
+        "1.1.0",
+        "1.1.1",
+        "1.1.2"
+    ],
+    "campaign_assigned_at": "2026-12-27T11:41:59.416836+00:00",
+    "campaign_data_modified_at": "2026-12-27T11:41:59.423157+00:00"
+}

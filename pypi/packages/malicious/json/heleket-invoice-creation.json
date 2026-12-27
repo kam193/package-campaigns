@@ -1,0 +1,16 @@
+{
+    "name": "heleket-invoice-creation",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-heleket-alternative",
+    "affected_versions": [
+        "1.0.0",
+        "1.0.1",
+        "1.0.2",
+        "1.0.3",
+        "1.1.0",
+        "1.1.1",
+        "1.1.2"
+    ],
+    "campaign_assigned_at": "2026-12-27T11:39:03.999164+00:00",
+    "campaign_data_modified_at": "2026-12-27T11:39:04.006737+00:00"
+}

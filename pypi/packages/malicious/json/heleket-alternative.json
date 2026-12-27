@@ -1,0 +1,10 @@
+{
+    "name": "heleket-alternative",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-heleket-alternative",
+    "affected_versions": [
+        "1.0.0"
+    ],
+    "campaign_assigned_at": "2026-12-27T11:30:04.470718+00:00",
+    "campaign_data_modified_at": "2026-12-27T11:30:04.480972+00:00"
+}
