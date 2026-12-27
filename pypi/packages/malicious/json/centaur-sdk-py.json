@@ -1,0 +1,13 @@
+{
+    "name": "centaur-sdk-py",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-centaur-sdk",
+    "affected_versions": [
+        "0.0.2",
+        "0.1.2",
+        "0.2.1",
+        "1.0.2"
+    ],
+    "campaign_assigned_at": "2026-12-27T09:04:17.054577+00:00",
+    "campaign_data_modified_at": "2026-12-27T09:04:17.076631+00:00"
+}
