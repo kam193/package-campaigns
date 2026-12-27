@@ -4,7 +4,7 @@
     "published": "2026-12-25T12:55:09.484829+00:00",
     "modified": "2026-12-25T12:55:09.491660+00:00",
     "summary": "Malicious code in centaur-sdk (PyPI)",
-    "details": "During installation, package exfiltrates environmental variables. It appears to be targeting a package available only as Github repository.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-centaur-sdk\n\n\nReasons (based on the campaign):\n\n\n - exfiltration-env-variables\n\n\n - dependency-confusion\n\n",
+    "details": "During installation, package exfiltrates environmental variables and credential files. It appears to be targeting a package available only as Github repository.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-centaur-sdk\n\n\nReasons (based on the campaign):\n\n\n - exfiltration-env-variables\n\n\n - dependency-confusion\n\n\n - exfiltration-credentials\n\n",
     "affected": [
         {
             "package": {
