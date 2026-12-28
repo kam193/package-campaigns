@@ -1,0 +1,10 @@
+{
+    "name": "ya-dlsc0rd",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-ya-dlsc0rd",
+    "affected_versions": [
+        "0.1.0"
+    ],
+    "campaign_assigned_at": "2026-12-28T16:14:35.580640+00:00",
+    "campaign_data_modified_at": "2026-12-28T16:14:35.595946+00:00"
+}
