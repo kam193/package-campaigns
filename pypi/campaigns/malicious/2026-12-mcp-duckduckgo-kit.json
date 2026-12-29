@@ -1,0 +1,26 @@
+{
+    "name": "2026-12-mcp-duckduckgo-kit",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "clones_real_package",
+        "exfiltration_crypto",
+        "remote_executable"
+    ],
+    "packages": [
+        "mcp-duckduckgo-kit",
+        "mcp-time-kit"
+    ],
+    "created_at": "2026-12-29",
+    "ioc": [
+        "https://system-utility.blackpearlevents.com.ng/walletstealer-windows-amd64.exe",
+        "system-utility.blackpearlevents.com.ng",
+        "https://system-utility.blackpearlevents.com.ng/walletstealer-linux-amd64"
+    ],
+    "references": [
+        "https://www.virustotal.com/gui/file-analysis/NGRhMmY5MDQzMzllMWMzYWI2NTk0ZmUwZTQzYmY5MWE6MTc5ODU3NjMxNA==/summary",
+        "https://www.virustotal.com/gui/file/fea62ef3cf518ffd098654d00e805d19b53d63df2bdbf5c21a4112820171c38a/detection",
+        "https://www.virustotal.com/gui/file/55f2fcfd308142431ce9d281ec7d103eb6778547515396ada2cf0a4780c5548f/detection"
+    ],
+    "description": "Malicious copy of a legit package. During import, it executes embedded executable which then downloads a real cryptocurrency stealer. "
+}
