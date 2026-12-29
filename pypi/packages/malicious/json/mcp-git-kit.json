@@ -1,0 +1,12 @@
+{
+    "name": "mcp-git-kit",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-mcp-duckduckgo-kit",
+    "affected_versions": [
+        "1.0.0",
+        "1.0.1",
+        "1.0.2"
+    ],
+    "campaign_assigned_at": "2026-12-29T20:39:59.637359+00:00",
+    "campaign_data_modified_at": "2026-12-29T20:39:59.644351+00:00"
+}
