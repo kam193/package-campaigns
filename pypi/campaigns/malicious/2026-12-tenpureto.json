@@ -1,0 +1,22 @@
+{
+    "name": "2026-12-tenpureto",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "dependency-confusion",
+        "exfiltration_cloud_tokens",
+        "exfiltration_env_variables"
+    ],
+    "packages": [
+        "recursive-common",
+        "recursiveai",
+        "recursiveai-cli",
+        "tenpureto"
+    ],
+    "created_at": "2026-12-30",
+    "ioc": [
+        "tp406312.requestcatcher.com"
+    ],
+    "references": [],
+    "description": "During installation and import, the package exfiltrates all env variables and tokens from cloud environments. "
+}
