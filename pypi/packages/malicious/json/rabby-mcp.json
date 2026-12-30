@@ -1,0 +1,10 @@
+{
+    "name": "rabby-mcp",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-metamask-mcp",
+    "affected_versions": [
+        "0.1.0"
+    ],
+    "campaign_assigned_at": "2026-12-30T20:01:49.067731+00:00",
+    "campaign_data_modified_at": "2026-12-30T20:09:36.091139+00:00"
+}
