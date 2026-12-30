@@ -2,7 +2,7 @@
     "schema_version": "1.7.4",
     "id": "pypi/2026-12-fastfetch/neofetch",
     "published": "2026-12-30T11:39:47.153890+00:00",
-    "modified": "2026-12-30T11:39:47.198943+00:00",
+    "modified": "2026-12-30T11:59:50.257061+00:00",
     "summary": "Malicious code in neofetch (PyPI)",
     "details": "Package silently executes a malicious executable, either directly embedded in the package or downloaded by an embedded executable. It then contains obfuscated code.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-fastfetch\n\n\nReasons (based on the campaign):\n\n\n - Downloads and executes a remote executable.\n\n\n - obfuscation\n\n",
     "affected": [
