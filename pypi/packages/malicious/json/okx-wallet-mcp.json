@@ -1,0 +1,10 @@
+{
+    "name": "okx-wallet-mcp",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-metamask-mcp",
+    "affected_versions": [
+        "0.2.0"
+    ],
+    "campaign_assigned_at": "2026-12-30T23:20:09.493312+00:00",
+    "campaign_data_modified_at": "2026-12-30T23:20:09.499081+00:00"
+}

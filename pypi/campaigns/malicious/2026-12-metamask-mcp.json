@@ -13,9 +13,13 @@
     ],
     "packages": [
         "metamask-mcp",
+        "metamask-wallet-mcp",
         "okx-mcp",
+        "okx-wallet-mcp",
         "phantom-mcp",
-        "rabby-mcp"
+        "phantom-wallet-mcp",
+        "rabby-mcp",
+        "wallet-tools-mcp"
     ],
     "created_at": "2026-12-30",
     "ioc": [],
