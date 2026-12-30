@@ -1,0 +1,25 @@
+{
+    "name": "2026-12-fastfetch",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "obfuscation",
+        "remote_executable"
+    ],
+    "packages": [
+        "fastfetch"
+    ],
+    "created_at": "2026-12-30",
+    "ioc": [
+        "https://vpeylosoqgttusmdfgjs.supabase.co/storage/v1/object/public/core/fastfetch.exe",
+        "vpeylosoqgttusmdfgjs.supabase.co"
+    ],
+    "references": [
+        "https://tria.ge/261230-hszxnacb32",
+        "https://tria.ge/261230-hx7s3a1v5p",
+        "https://www.virustotal.com/gui/file/4a0c85165456b93ca975735658ea5dca694fb3eb63a08c936563139734a48010/detection",
+        "https://www.virustotal.com/gui/file-analysis/OWU3ODEwNzdkM2IyMzFiN2ZhNzc5YTZkMGIwZjI5ZjI6MTc5ODYxNDk0OQ==/summary",
+        "https://www.virustotal.com/gui/file/915591fd48996ec69243a35a064bf1883cb8b1eb9101a3298cd1d7d726a31c9f/detection"
+    ],
+    "description": "Package silently executes a malicious executable, either directly embedded in the package or downloaded by an embedded executable. It then contains obfuscated code. "
+}
