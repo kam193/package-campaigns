@@ -32,6 +32,12 @@
             "confidence": "low",
             "kind": "Wave",
             "comment": "Island.io connects basic-crypt/colook with a campaign also using the dependency pattern but with different infrastructure. "
+        },
+        {
+            "type": "campaign",
+            "name": "2026-12-litespan",
+            "confidence": "high",
+            "kind": "Wave"
         }
     ]
 }

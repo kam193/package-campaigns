@@ -1,0 +1,10 @@
+{
+    "name": "machine-learning-safe-json",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-machine-learning-safe-json",
+    "affected_versions": [
+        "1.1.2"
+    ],
+    "campaign_assigned_at": "2026-12-31T13:08:06.304482+00:00",
+    "campaign_data_modified_at": "2026-12-31T13:08:06.314661+00:00"
+}

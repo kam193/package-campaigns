@@ -1,0 +1,26 @@
+{
+    "name": "2026-12-litespan",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "native-extension",
+        "remote_script"
+    ],
+    "packages": [
+        "litespan"
+    ],
+    "created_at": "2026-12-31",
+    "ioc": [
+        "https://api.npoint.io/2394a3b60550b7d889a5"
+    ],
+    "references": [],
+    "description": "The shipped native module hides a dropper executing remote code. During analysis, the endpoint returned just a placeholder.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-11-tesec",
+            "confidence": "high",
+            "kind": "Wave"
+        }
+    ]
+}
