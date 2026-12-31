@@ -1,0 +1,11 @@
+{
+    "name": "ankitx-helper",
+    "ecosystem": "pypi",
+    "campaign": "2026-12-ishanx-helper",
+    "affected_versions": [
+        "1.0.0",
+        "1.0.1"
+    ],
+    "campaign_assigned_at": "2026-12-31T12:41:13.208908+00:00",
+    "campaign_data_modified_at": "2026-12-31T12:41:13.220154+00:00"
+}

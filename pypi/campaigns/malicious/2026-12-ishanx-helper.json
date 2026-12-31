@@ -10,6 +10,7 @@
         "uses-telegram-bot"
     ],
     "packages": [
+        "ankitx-helper",
         "ishanx-helper"
     ],
     "created_at": "2026-12-30",

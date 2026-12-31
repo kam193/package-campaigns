@@ -4,7 +4,7 @@
     "published": "2026-12-30T19:55:49.914296+00:00",
     "modified": "2026-12-30T19:55:49.920493+00:00",
     "summary": "Malicious code in ishanx-helper (PyPI)",
-    "details": "During installation the package exfiltrates sensitive files and environment variables.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-ishanx-helper\n\n\nReasons (based on the campaign):\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n\n - exfiltration-credentials\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - uses-telegram-bot\n\n",
+    "details": "During installation the package exfiltrates sensitive files and environment variables.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-ishanx-helper\n\n\nReasons (based on the campaign):\n\n\n - files-exfiltration\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n\n - exfiltration-env-variables\n\n\n - exfiltration-credentials\n\n\n - uses-telegram-bot\n\n",
     "affected": [
         {
             "package": {
