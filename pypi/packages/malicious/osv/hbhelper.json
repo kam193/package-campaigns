@@ -2,7 +2,7 @@
     "schema_version": "1.7.4",
     "id": "pypi/2026-12-hbhelper/hbhelper",
     "published": "2026-12-30T23:47:37.200389+00:00",
-    "modified": "2026-12-30T23:47:37.211183+00:00",
+    "modified": "2026-12-31T05:26:26.537940+00:00",
     "summary": "Malicious code in hbhelper (PyPI)",
     "details": "The package hides an undisclosed proxy and uses the user's computer to relay connections.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-hbhelper\n\n\nReasons (based on the campaign):\n\n\n - hidden-proxy\n\n\n - action-hidden-in-lib-usage\n\n",
     "affected": [
@@ -18,7 +18,8 @@
                 "0.3.2",
                 "0.3.3",
                 "0.3.4",
-                "0.3.5"
+                "0.3.5",
+                "0.3.6"
             ]
         }
     ],
