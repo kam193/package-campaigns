@@ -12,6 +12,10 @@
         "persistence"
     ],
     "packages": [
+        "evm-mcp",
+        "evm-wallet-mcp",
+        "mcp-wallet",
+        "mcp-wallet-kit",
         "metamask-mcp",
         "metamask-wallet-mcp",
         "okx-mcp",
