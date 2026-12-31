@@ -28,5 +28,13 @@
     "created_at": "2026-12-30",
     "ioc": [],
     "references": [],
-    "description": "During installation and import, the package establishes persistence, exfiltrates sensitive environment variables and files related to cryptocurrency wallets, and modifies copied crypto addresses."
+    "description": "During installation and import, the package establishes persistence, exfiltrates sensitive environment variables and files related to cryptocurrency wallets, and modifies copied crypto addresses.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-12-chain-wallet-mcp",
+            "confidence": "high",
+            "kind": "Wave"
+        }
+    ]
 }

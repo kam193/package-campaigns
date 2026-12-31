@@ -1,0 +1,30 @@
+{
+    "name": "2026-12-chain-wallet-mcp",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "clipboard_modify",
+        "crypto-related",
+        "exfiltration_crypto",
+        "exfiltration_env_variables",
+        "files_exfiltration",
+        "sandbox-detection"
+    ],
+    "packages": [
+        "chain-wallet-mcp",
+        "coinbase-mcp",
+        "trustwallet-mcp"
+    ],
+    "created_at": "2026-12-31",
+    "ioc": [],
+    "references": [],
+    "description": "During import, package starts polling for remote configuration and based on it exfiltrates local files and sweeps cryptocurrency addresses in clipboard. It targets primarily cryptocurrency-related configuration.",
+    "relations": [
+        {
+            "type": "campaign",
+            "name": "2026-12-metamask-mcp",
+            "confidence": "high",
+            "kind": "Wave"
+        }
+    ]
+}
