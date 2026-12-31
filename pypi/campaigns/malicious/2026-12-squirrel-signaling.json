@@ -1,0 +1,16 @@
+{
+    "name": "2026-12-squirrel-signaling",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "backdoor",
+        "remote_commands"
+    ],
+    "packages": [
+        "squirrel-signaling"
+    ],
+    "created_at": "2026-12-31",
+    "ioc": [],
+    "references": [],
+    "description": "Package silently configures an unauthenticated endpoint executing sent commands. First identified by Aikido."
+}
