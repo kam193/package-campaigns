@@ -1,0 +1,17 @@
+{
+    "name": "2027-01-nb-micromamba-kernels",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "basic_exfiltration",
+        "exfiltration_cloud_tokens",
+        "targetted-attack"
+    ],
+    "packages": [
+        "nb-micromamba-kernels"
+    ],
+    "created_at": "2027-01-01",
+    "ioc": [],
+    "references": [],
+    "description": "During installation package attempts to fingerprint the environment and exfiltrate information from cloud metadata endpoints."
+}

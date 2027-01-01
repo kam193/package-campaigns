@@ -1,0 +1,10 @@
+{
+    "name": "nb-micromamba-kernels",
+    "ecosystem": "pypi",
+    "campaign": "2027-01-nb-micromamba-kernels",
+    "affected_versions": [
+        "99.0.0"
+    ],
+    "campaign_assigned_at": "2027-01-01T02:42:53.797702+00:00",
+    "campaign_data_modified_at": "2027-01-01T02:42:53.804266+00:00"
+}
