@@ -1,0 +1,10 @@
+{
+    "name": "cryptonia",
+    "ecosystem": "pypi",
+    "campaign": "2027-01-cryptonia",
+    "affected_versions": [
+        "0.0.1"
+    ],
+    "campaign_assigned_at": "2027-01-01T17:04:08.424634+00:00",
+    "campaign_data_modified_at": "2027-01-01T17:04:08.438417+00:00"
+}

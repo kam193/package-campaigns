@@ -1,0 +1,20 @@
+{
+    "name": "2027-01-cryptonia",
+    "ecosystem": "pypi",
+    "category": "malicious",
+    "abuse_categories": [
+        "RAT",
+        "persistence",
+        "remote_commands",
+        "uses-telegram-bot"
+    ],
+    "packages": [
+        "cryptonia"
+    ],
+    "created_at": "2027-01-01",
+    "ioc": [],
+    "references": [
+        "https://www.virustotal.com/gui/file/c73e42bca18d3e6a388e061653d64948279382aaed84743e72f33b4622a91830/detection"
+    ],
+    "description": "During import, the code starts a bundled executable which then establishes persistence and polls for commands."
+}
